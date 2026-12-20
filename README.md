@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31gtdc7xqrtayzdss6ymxx4g44ke&cover_image=true&theme=natemoo-re&show_offline=false&background_color=292929&interchange=false&profanity=true&hide_remaster=true&bar_color=aaacaa&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31gtdc7xqrtayzdss6ymxx4g44ke&redirect=true)
+![img](https://64.media.tumblr.com/707f3719657bd4bddaef2f82aa312e4b/2892937afd63c936-d3/s100x200/8f19a245120cfa38213013e2ea78d1e3d169126f.pnj)  ![gif](https://64.media.tumblr.com/7746ba0859db3f7d48d4eaaa7c284a50/d7b6b6a9ce405e87-26/s100x200/dd996a18257ab510d140382f1f1678c4e97368f2.webp) 
 
 ![img](https://media.discordapp.net/attachments/1540597127665811639/1584036666144989245/Tak_berjudul16_20261220102716.png?ex=6b28909b&is=6b273f1b&hm=0ae50a644319edf2cbbc52a159abf1b4863c17227632860b9a62c7f44a273b26&format=webp&quality=lossless&width=468&height=295)
 
@@ -23,7 +23,7 @@ $\color{#7D8E9B}{\textsf{sometimes people think im really cool like a block of i
       $\color{#00000}{\textsf{ page best viewed in dekstop }}$ <br>
       $\color{#7D8E9B}{\textsf{　sx147 rluai phlegchol }}$ <br>
       $\color{#00000}{\textsf{ chaotic neutral estj lie }}$ <br>
-      $\color{#7D8E9B}{\textsf{ moxwdrg  vfle  }}$ <br>
+      $\color{#7D8E9B}{\textsf{ moxwdrg  vfle cluster a  }}$ <br>
       $\color{#7D8E9B}{\textsf{ late respond usually , im  very busy }}$ <br>
 
 </th>
