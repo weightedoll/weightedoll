@@ -16,39 +16,25 @@ $\color{#7D8E9B}{\textsf{sometimes people think im really cool like a block of i
 
 ![div](https://64.media.tumblr.com/b1b0237403e264ad5871a86c3e818f81/9414fe562c4dbd84-b0/s400x600/12112d7bc6b53c01ad6716b3e68bf29414389a61.pnj)
 
-<img align="left" width="350" height="250" src="https://media.discordapp.net/attachments/1540597127665811639/1584036663267565588/Tak_berjudul16_20261220102937.png?ex=6b28909a&is=6b273f1a&hm=f57830729c13ba0082615e901ffd3bee3a48af5abf7afc185457eb828bbdbbe4&format=webp&quality=lossless&width=768&height=517"/>
 
 <table>
   <tr>
     <th>
-      $\color{#00000}{\textsf{＞＜﹐canine /  isaak}}$ <br>
-      $\color{#7D8E9B}{\textsf{　♡𓏼　𓃉　she  it ﹕}}$ <br>
-      $\color{#00000}{\textsf{　　 🎱　﹒　06 /  01  / 2011 }}$ <br>
-      $\color{#7D8E9B}{\textsf{ girlflux  polysexual  }}$ <br>
-      $\color{#00000}{\textsf{＞＜  follow  ma  tiktok  account  @deadboyscanbemoetoo i animate n draw  }}$ <br>
-      $\color{#7D8E9B}{\textsf{  c+h  encouraged  please  2 }}$ <br>
-      $\color{#00000}{\textsf{　　 　﹒　whisper  2  int  im  mostly  afk  all da time﹕}}$ <br>
-      $\color{#7D8E9B}{\textsf{ DNI if  u wan6  me  just 4 supporter help }}$ <br>
+      $\color{#00000}{\textsf{ page best viewed in dekstop }}$ <br>
+      $\color{#7D8E9B}{\textsf{　sx147 rluai phlegchol }}$ <br>
+      $\color{#00000}{\textsf{ chaotic neutral estj lie }}$ <br>
+      $\color{#7D8E9B}{\textsf{ moxwdrg  vfle  }}$ <br>
+      $\color{#7D8E9B}{\textsf{ late respond usually , im  very busy }}$ <br>
+
 </th>
 </tr>
 </table>
 
 <div align="center">
-  
-![div](https://64.media.tumblr.com/5573dfc8adcc7080b18aa434e5743952/53460eb827122b25-a2/s400x600/2bef2dd1ea8dcc9ecf8f7e05e5a77625faa97136.pnj)
 
-<img align="right" width="250" height="250" alt="all graphics made by me" src="https://media.discordapp.net/attachments/1540597127665811639/1584036663762354348/Tak_berjudul16_20261220103050.png?ex=6b28909a&is=6b273f1a&hm=6ef470a1d964bf762b7515f64e0c8ea259190d480192ed286125c2f131d862d5&format=webp&quality=lossless&width=100&height=100"/>
 
-<table>
-  <tr>
-    <th>
-      $\color{#00000}{\textsf{　　⊹𓏼　𓂃　my  discord is  maggotstuffed  friend me ypp }}$ <br>
-      $\color{#7D8E9B}{\textsf{  .  I LOVE BLOOD DEBT!   and additional homestuck  }}$ <br>
-      $\color{#00000}{\textsf{ please   moot  me  yp  if  u  like  em . }}$ <br>
-      $\color{#7D8E9B}{\textsf{ i  also  like. .  ..  }}$ <br>
-      $\color{#00000}{\textsf{　　 　♡𓏼　𓃉　katie jane garside, crucify april , toxic lipstick 　﹒　}}$ <br>
-      $\color{#7D8E9B}{\textsf{＞＜﹐ AND.  cats millionaire  im brainrotted help meh }}$ <br>
-      $\color{#7D8E9B}{\textsf{　　 　﹒　b nice! take care of yourself!﹕}}$ <br>
+
+
 </th>
 </tr>
 </table>
@@ -61,7 +47,9 @@ $\color{#7D8E9B}{\textsf{sometimes people think im really cool like a block of i
 ![img](https://media.discordapp.net/attachments/1540597127665811639/1584036664437776525/Tak_berjudul16_20261220103330.png?ex=6b28909a&is=6b273f1a&hm=53deb5a0c909fc67a08755bc3ff32899b950a9ca922d23b899d18a2493321935&format=webp&quality=lossless&width=112&height=112)
 
 $\color{#7D8E9B}{\textsf{iakov i love you}}$
-$\color{#000000}{\textsf{mandatory ioakim too }}$
+$\color{#000000}{\textsf{ check out my socials }}$
+
+[tiktok](https://www.tiktok.com/@deadboyscanbemoetoo)         [twitter](https://x.com/4nikosan)
 
 
 
