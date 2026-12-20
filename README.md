@@ -9,8 +9,7 @@
 ིྀ 𓎟ᛝ𓎟𓎟　　𓎟𓎟ᛝ𓎟 ྀི
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Tiny2&size=20&duration=1500&pause=1000&color=7D8E9B&center=true&multiline=true&width=435&height=79&lines=sometimes+when+im+socializing;...+i+get+nerveous+and+act+rude," alt="Typing SVG" /></a>
-     
-$\color{#7D8E9B}{\textsf{sometimes people think im really cool like a block of ice !}}$
+     $\color{#7D8E9B}{\textsf{sometimes people think im really cool like a block of ice !}}$
 
 ▄︻デ══━一✸ ˎˊ˗
 
