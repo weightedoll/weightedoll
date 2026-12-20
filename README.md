@@ -6,7 +6,7 @@
 
 ![img](https://media.discordapp.net/attachments/1540597127665811639/1584036666144989245/Tak_berjudul16_20261220102716.png?ex=6b28909b&is=6b273f1b&hm=0ae50a644319edf2cbbc52a159abf1b4863c17227632860b9a62c7f44a273b26&format=webp&quality=lossless&width=468&height=295)
 
-ིྀ 𓎟ᛝ𓎟𓎟　　𓎟𓎟ᛝ𓎟 ྀི
+𓎟𓎟𓎟　　𓎟𓎟𓎟 
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Tiny2&size=20&duration=1500&pause=1000&color=7D8E9B&center=true&multiline=true&width=435&height=79&lines=sometimes+when+im+socializing;...+i+get+nerveous+and+act+rude," alt="Typing SVG" /></a>
 
