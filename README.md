@@ -23,7 +23,7 @@ $\color{#7D8E9B}{\textsf{sometimes people think im really cool like a block of i
       $\color{#00000}{\textsf{ page best viewed in dekstop }}$ <br>
       $\color{#7D8E9B}{\textsf{　sx147 rluai phlegchol }}$ <br>
       $\color{#00000}{\textsf{ chaotic neutral estj lie }}$ <br>
-      $\color{#7D8E9B}{\textsf{ moxwdrg  vfle cluster a  }}$ <br>
+      $\color{#7D8E9B}{\textsf{ moxwdrg  vfle suspected cluster a  }}$ <br>
       $\color{#7D8E9B}{\textsf{ late respond usually , im  very busy }}$ <br>
 
 </th>
